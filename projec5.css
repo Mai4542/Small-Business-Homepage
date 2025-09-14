@@ -1,0 +1,102 @@
+body
+{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+header 
+{
+    background-color: #005f73;
+    color: white;
+    padding: 5vw;
+    display: flex;
+    padding-top: 1vh;
+    font-size: 18px;
+    height: 20vh;
+}
+a
+{
+   padding-top: 8vh;
+   padding-left: 9vw;
+   text-decoration: none;
+   color: white;
+
+}
+.s1
+{
+    background-image: url('https://i.imgur.com/oXrLmSl.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+.div1
+{
+    padding-top: 2vh;
+    border: 1vh solid rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.375);
+    width: 50vw;
+    height: 30vh;
+}
+.b
+{
+    background-color: #ee6c4d;
+    text-decoration: none;
+    padding: 1.5vw 2vh;
+    color: white;
+    border-radius: 1vw;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.5s;
+}
+.b:hover
+{
+    background-color: #d64b2a;
+}
+#service
+{
+    background-color: #fff;
+    padding: 5vw;
+    text-align: center;
+    
+}
+#service h2
+{
+    color:  #007bff;;
+}
+#about
+{
+    background-color: #f0f0f0;
+    padding: 5vw;
+    text-align: center;
+    
+}
+#contact
+{
+    background-color: #fff;
+    padding: 5vw;
+    text-align: center;
+    
+}
+#about h2
+{
+     color: #28a745;
+}
+#contact h2
+{
+    color: #dc3545;
+}
+footer
+{
+    background-color: #005f73;
+    text-align: center;
+    color: white;
+    height: 7vh;
+    padding-top: 3vh;
+}
